@@ -1,7 +1,7 @@
 # Bioinformatics Skill Trends
 
-Snapshot date: 2026-11-30  
-Verified live roles: 5  
+Snapshot date: 2026-12-07  
+Verified live roles: 3  
 Unique companies: 2
 
 ## Method
@@ -10,22 +10,22 @@ Unique companies: 2
 - Trend tags are normalized from responsibilities and requirements so they can be compared across companies.
 
 ## Role mix
-- Bioinformatics Scientist: 5
+- Bioinformatics Scientist: 3
 
 ## Work-mode mix
-- Hybrid: 3
-- Remote: 2
+- Hybrid: 2
+- Remote: 1
 
 ## Top skill index
-- Cancer / liquid biopsy / biomarkers: 4/5 roles (80.0%)
-- Cross-functional collaboration: 1/5 roles (20.0%)
+- Cancer / liquid biopsy / biomarkers: 2/3 roles (66.7%)
+- Cross-functional collaboration: 1/3 roles (33.3%)
 
 ## What is trending
-- Python appears in 0/5 live roles and remains the baseline programming skill.
-- Pipeline or workflow work appears in 0/5 roles, which keeps production-oriented bioinformatics central to the market.
-- Oncology or biomarker-oriented work appears in 4/5 roles in this snapshot.
-- Cloud appears in 0/5 roles and ML or AI appears in 0/5 roles.
-- Explicit workflow engines such as Nextflow, WDL, or Snakemake appear in 0/5 roles.
+- Python appears in 0/3 live roles and remains the baseline programming skill.
+- Pipeline or workflow work appears in 0/3 roles, which keeps production-oriented bioinformatics central to the market.
+- Oncology or biomarker-oriented work appears in 2/3 roles in this snapshot.
+- Cloud appears in 0/3 roles and ML or AI appears in 0/3 roles.
+- Explicit workflow engines such as Nextflow, WDL, or Snakemake appear in 0/3 roles.
 
 ## Source notes
 - Greenhouse source 'neptunebio' failed: HTTP Error 404: Not Found
